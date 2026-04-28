@@ -1,0 +1,19 @@
+{
+  "type": "module",
+  "scripts": {
+    "fetch": "tsx src/fetch.ts",
+    "analyze": "tsx src/analyze.ts",
+    "viz": "tsx src/visualize.ts",
+    "build": "npm run fetch && npm run analyze && npm run viz"
+  },
+  "dependencies": {
+    "@composio/core": "^0.8.0",
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.10",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
