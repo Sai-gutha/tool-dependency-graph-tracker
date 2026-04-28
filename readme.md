@@ -1,4 +1,4 @@
-# build a tool dependency graph (60-120 mins)
+# build a tool dependency graph
 
 we care about the quality and structure of the dependency relationships you discover
 
